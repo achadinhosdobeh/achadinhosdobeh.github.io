@@ -1,5 +1,15 @@
 [
  {
+  "numero": 2,
+  "titulo": "Air Fryer Oven Britânia 11L 8 Funções 1800W Painel Digital BAF11A",
+  "preco": 329.0,
+  "preco_antigo": 473.1,
+  "desconto": 30,
+  "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0002.jpg",
+  "link": "https://meli.la/32AMaKC",
+  "fonte": "Mercado Livre"
+ },
+ {
   "numero": 1,
   "titulo": "Smart Tv 32 Philco P32vik Roku Led Dolby Audio Hdr Wi-fi 110/220v",
   "preco": 999.0,
