@@ -5,6 +5,7 @@
   "preco": 329.0,
   "preco_antigo": 473.1,
   "desconto": 30,
+  "pix": false,
   "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0002.jpg",
   "link": "https://meli.la/32AMaKC",
   "fonte": "Mercado Livre"
