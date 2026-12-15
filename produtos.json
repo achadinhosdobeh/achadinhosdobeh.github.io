@@ -1,5 +1,16 @@
 [
  {
+  "numero": 3,
+  "titulo": "Fone De Ouvido In ear Soundcore P20i Bluetooth 5.3 Grave Potente Drivers 10mm 30h Bateria Carregamento Rápido Personalização De Som Via App Ipx5 2 Mics Ia Para Chamadas Claras Case Compacto Cor Branco",
+  "preco": 120.0,
+  "preco_antigo": 299.0,
+  "desconto": 60,
+  "pix": false,
+  "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0003.jpg",
+  "link": "https://meli.la/2Z6fWqH",
+  "fonte": "Mercado Livre"
+ },
+ {
   "numero": 2,
   "titulo": "Air Fryer Oven Britânia 11L 8 Funções 1800W Painel Digital BAF11A",
   "preco": 329.0,
@@ -8,7 +19,9 @@
   "pix": false,
   "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0002.jpg",
   "link": "https://meli.la/32AMaKC",
-  "fonte": "Mercado Livre"
+  "fonte": "Mercado Livre",
+  "data": "2026-12-15 20:20",
+  "post": "https://www.instagram.com/p/Dg_MdhGDNIf/"
  },
  {
   "numero": 1,
