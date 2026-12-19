@@ -1,5 +1,16 @@
 [
  {
+  "numero": 9,
+  "titulo": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
+  "preco": 69.8,
+  "preco_antigo": 199.98,
+  "desconto": 65,
+  "pix": false,
+  "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0009.jpg",
+  "link": "https://meli.la/2GVfVKE",
+  "fonte": "Mercado Livre"
+ },
+ {
   "numero": 8,
   "titulo": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
   "preco": 78.9,
@@ -8,7 +19,9 @@
   "pix": false,
   "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0008.jpg",
   "link": "https://meli.la/2BkQ4c5",
-  "fonte": "Mercado Livre"
+  "fonte": "Mercado Livre",
+  "data": "2026-12-19 09:32",
+  "post": "https://www.instagram.com/p/DhIVgVIFhtE/"
  },
  {
   "numero": 7,
