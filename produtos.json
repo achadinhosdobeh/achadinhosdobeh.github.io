@@ -1,5 +1,16 @@
 [
  {
+  "numero": 10,
+  "titulo": "Régua Extensão Elétrica 6 Tomadas Filtro Linha 10a Cabo 2 Metros",
+  "preco": 28.89,
+  "preco_antigo": 44.89,
+  "desconto": 36,
+  "pix": false,
+  "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0010.jpg",
+  "link": "https://meli.la/1sdb7nu",
+  "fonte": "Mercado Livre"
+ },
+ {
   "numero": 9,
   "titulo": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
   "preco": 69.8,
@@ -8,7 +19,9 @@
   "pix": false,
   "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0009.jpg",
   "link": "https://meli.la/2GVfVKE",
-  "fonte": "Mercado Livre"
+  "fonte": "Mercado Livre",
+  "data": "2026-12-19 09:34",
+  "post": "https://www.instagram.com/p/DhIVrcoFqgK/"
  },
  {
   "numero": 8,
