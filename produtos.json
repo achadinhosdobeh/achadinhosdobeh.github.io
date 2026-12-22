@@ -1,5 +1,16 @@
 [
  {
+  "numero": 20,
+  "titulo": "Brinox - Jogo de Panelas Antiaderente Ceramic Life 6 Peças Easy - Carbono",
+  "preco": 249.0,
+  "preco_antigo": 349.9,
+  "desconto": 29,
+  "pix": false,
+  "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0020.jpg",
+  "link": "https://meli.la/2QPEWe2",
+  "fonte": "Mercado Livre"
+ },
+ {
   "numero": 19,
   "titulo": "Manta Sofá Grande Decorativa 240x180 Protetora",
   "preco": 39.98,
@@ -8,7 +19,9 @@
   "pix": false,
   "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0019.jpg",
   "link": "https://meli.la/1sd6dcd",
-  "fonte": "Mercado Livre"
+  "fonte": "Mercado Livre",
+  "data": "2026-12-22 20:46",
+  "post": "https://www.instagram.com/p/DhRRAomFvp2/"
  },
  {
   "numero": 18,
