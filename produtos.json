@@ -1,5 +1,16 @@
 [
  {
+  "numero": 16,
+  "titulo": "Ventilador De Mesa 30cm Super Power 60w Preto 127v 6 Pás",
+  "preco": 139.9,
+  "preco_antigo": 161.76,
+  "desconto": 14,
+  "pix": false,
+  "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0016.jpg",
+  "link": "https://meli.la/1z4eDoF",
+  "fonte": "Mercado Livre"
+ },
+ {
   "numero": 15,
   "titulo": "Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 127V",
   "preco": 301.0,
@@ -8,7 +19,9 @@
   "pix": false,
   "imagem": "https://raw.githubusercontent.com/achadinhosdobeh/achadinhosdobeh.github.io/main/imagens/achadinho-0015.jpg",
   "link": "https://meli.la/2Xbcvmp",
-  "fonte": "Mercado Livre"
+  "fonte": "Mercado Livre",
+  "data": "2026-12-19 09:49",
+  "post": "https://www.instagram.com/p/DhIXcMRgCYX/"
  },
  {
   "numero": 14,
